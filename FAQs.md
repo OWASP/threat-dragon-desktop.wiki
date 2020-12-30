@@ -7,7 +7,7 @@ and with version 1.3 (released September 2020) the migration is almost complete.
 sourced from Mike's github account, which gives continuity to the origins of Threat Dragon.
 
 ### Why do I get 'developer can not be verified' errors after installing on MacOS?
-The Threat Dragon .dmg files are not code signed, so when running for the first time an error message will probably be shown in a pop-up window. This is along the lines of 'OWASP Threat Dragon cannot be opened because the developer cannot be verified' or “OWASP ZAP” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware'.
+The Threat Dragon .dmg files are not code signed, so when running for the first time an error message will probably be shown in a pop-up window. This is along the lines of '_OWASP Threat Dragon cannot be opened because the developer cannot be verified_' or '_“OWASP ZAP” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware_'.
 
 To resolve this:
 1. close the error message popup
