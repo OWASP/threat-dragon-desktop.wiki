@@ -7,7 +7,10 @@ and with version 1.3 (released September 2020) the migration is almost complete.
 sourced from Mike's github account, which gives continuity to the origins of Threat Dragon.
 
 ### Why do I get 'developer can not be verified' errors after installing on MacOS?
-The Threat Dragon .dmg files are not code signed, so when running for the first time an error message will probably be shown in a pop-up window. This is along the lines of '_OWASP Threat Dragon cannot be opened because the developer cannot be verified_' or '_“OWASP ZAP” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware_'.
+The Threat Dragon .dmg files are not code signed, so when running for the first time an error message will
+probably be shown in a pop-up window.
+This is along the lines of '_OWASP Threat Dragon cannot be opened because the developer cannot be verified_'
+or '_“OWASP ZAP” cannot be opened because the developer cannot be verified, macOS cannot verify that this app is free from malware_'.
 
 To resolve this:
 1. close the error message popup
@@ -17,4 +20,20 @@ To resolve this:
 1. click 'Open' and Threat Dragon now runs OK
 1. this only has to be done once, after this Threat Dragon can be run as normal
 
-Threat Dragon is now saved as an exception to your security settings, and you can run it in the future by double-clicking it just as you can any registered app.
+Threat Dragon is now saved as an exception to your security settings,
+and you can run it in the future by double-clicking it just as you can any registered app.
+
+### Can I run Threat  Dragon from a command line?
+With the desktop version of Threat Dragon installed there is a command line interface
+which can be used if the executable is in the environment path.
+For example run this command to get help :
+
+`OWASP-Threat-Dragon help`
+
+And to export a given threat model file to pdf :
+
+`OWASP-Threat-Dragon pdf ./threat-model.json --verbose`
+
+or on Windows:
+
+`OWASP-Threat-Dragon.exe pdf .\threat-model.json --verbose`
