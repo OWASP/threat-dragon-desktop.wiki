@@ -5,12 +5,12 @@
 ## Install instructions
 ### Linux installer and AppImage
 Packages for both Debian and Fedora Linux on AMD64 and X86-64bit platforms can be downloaded from the
-[releases folder](https://github.com/mike-goodwin/owasp-threat-dragon-desktop/releases), along with
+[releases folder](https://github.com/OWASP/threat-dragon-desktop/releases/), along with
 snap and AppImage installers.
 
 ### MacOS installer
 The .dmg installer for MacOS can be downloaded from the
-[releases folder](https://github.com/mike-goodwin/owasp-threat-dragon-desktop/releases).
+[releases folder](https://github.com/OWASP/threat-dragon-desktop/releases/).
 Open the download and drag 'OWASP Threat  Dragon' to the application directory. When the copy has
 finished then Threat  Dragon can be run from launchpad or Finder -> Applications.
 
@@ -23,7 +23,7 @@ to resolve this.
 
 ### Windows installer
 The .exe installer for Windows can be downloaded from the
-[releases folder](https://github.com/mike-goodwin/owasp-threat-dragon-desktop/releases).
+[releases folder](https://github.com/OWASP/threat-dragon-desktop/releases/).
 
 ### Command line using npm
 
