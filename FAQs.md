@@ -2,8 +2,8 @@
 
 * [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
 * [Why do I get 'developer can not be verified' errors after installing on MacOS?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
-* [Can I run Threat  Dragon from a command line?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs/_edit#can-i-run-threat--dragon-from-a-command-line)
-* [Is there a command line interface for Threat Dragon?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs/_edit#is-there-a-command-line-interface-for-threat-dragon)
+* [Can I run Threat  Dragon from a command line?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs/#can-i-run-threat--dragon-from-a-command-line)
+* [Is there a command line interface for Threat Dragon?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs/#is-there-a-command-line-interface-for-threat-dragon)
 
 ###  Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
 For more than 4 years Mike hosted Threat Dragon on his personal github area, and in mid-2020 he felt that the
