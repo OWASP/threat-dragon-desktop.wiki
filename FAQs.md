@@ -1,5 +1,10 @@
 ## Threat dragon desktop FAQs
 
+* [Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs#why-do-the-earlier-releases-come-from-mike-goodwins-repo-not-the-owasp-repo)
+* [Why do I get 'developer can not be verified' errors after installing on MacOS?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs#why-do-i-get-developer-can-not-be-verified-errors-after-installing-on-macos)
+* [Can I run Threat  Dragon from a command line?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs/_edit#can-i-run-threat--dragon-from-a-command-line)
+* [Is there a command line interface for Threat Dragon?](https://github.com/OWASP/threat-dragon-desktop/wiki/FAQs/_edit#is-there-a-command-line-interface-for-threat-dragon)
+
 ###  Why do the earlier releases come from Mike Goodwin's repo, not the OWASP repo?
 For more than 4 years Mike hosted Threat Dragon on his personal github area, and in mid-2020 he felt that the
 time was right for it to migrate to the OWASP organisation github space. This was done through June and July 2020
@@ -24,6 +29,22 @@ Threat Dragon is now saved as an exception to your security settings,
 and you can run it in the future by double-clicking it just as you can any registered app.
 
 ### Can I run Threat  Dragon from a command line?
+With the desktop version of Threat Dragon installed, and if the executable is
+in the environment path, then it can be run from the command line.
+
+For example on MacOS and Linux:
+
+`OWASP-Threat-Dragon`
+
+or on Windows:
+
+`OWASP-Threat-Dragon.exe`
+
+AppImage does not need installation, so after downloading version 1.3.1 for example:
+
+`./OWASP-Threat-Dragon-1.3.1.AppImage`
+
+### Is there a command line interface for Threat Dragon?
 With the desktop version of Threat Dragon installed there is a command line interface
 which can be used if the executable is in the environment path.
 For example run this command to get help :
@@ -37,3 +58,10 @@ And to export a given threat model file to pdf :
 or on Windows:
 
 `OWASP-Threat-Dragon.exe pdf .\threat-model.json --verbose`
+
+or using AppImage (using version 1.3.1 for example):
+
+`./OWASP-Threat-Dragon-1.3.1.AppImage pdf ./threat-model.json --verbose`
+
+Note that the path to the JSON file needs to be resolvable, so use the full path
+or the './' if the file is in the working directory.
