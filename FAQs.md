@@ -49,19 +49,19 @@ With the desktop version of Threat Dragon installed there is a command line inte
 which can be used if the executable is in the environment path.
 For example run this command to get help :
 
-`OWASP-Threat-Dragon help`
+`OWASP-Threat-Dragon --help`
 
 And to export a given threat model file to pdf :
 
-`OWASP-Threat-Dragon pdf ./threat-model.json --verbose`
+`OWASP-Threat-Dragon --pdf ./threat-model.json --verbose`
 
 or on Windows:
 
-`OWASP-Threat-Dragon.exe pdf .\threat-model.json --verbose`
+`OWASP-Threat-Dragon.exe --pdf .\threat-model.json --verbose`
 
 or using AppImage (using version 1.3.1 for example):
 
-`./OWASP-Threat-Dragon-1.3.1.AppImage pdf ./threat-model.json --verbose`
+`./OWASP-Threat-Dragon-1.3.1.AppImage --pdf ./threat-model.json --verbose`
 
 Note that the path to the JSON file needs to be resolvable, so use the full path
 or the './' if the file is in the working directory.
